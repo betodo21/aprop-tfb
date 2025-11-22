@@ -1,0 +1,70 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.aprop">
+
+    <!-- Permisos -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Aprop"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <activity
+            android:name=".ui.DisponibilidadProfesionalActivity"
+            android:exported="false" />
+
+        <!-- 🔹 NUEVA ACTIVITY QUE USA EL SERVIDOR -->
+        <activity
+            android:name=".ui.GestionDisponibilidadActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RoleSelectionActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Aprop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".auth.LoginActivity" />
+        <activity android:name=".auth.RegisterActivity" />
+        <activity android:name=".ui.UserMainActivity" />
+        <activity android:name=".ui.ProfessionalMainActivity" />
+        <activity android:name=".ui.ListaRubrosActivity" />
+        <activity android:name=".ui.ProfesionalesPorRubroActivity" />
+        <activity android:name=".ui.ReservarServicioActivity" />
+        <activity android:name=".ui.VerDisponibilidadActivity" />
+        <activity android:name=".ui.GestionReservasActivity" />
+        <activity android:name=".ui.ReservasProfesionalActivity" />
+        <activity android:name=".ui.PostularseActivity" />
+        <activity android:name=".ui.VerPostulacionesActivity" />
+        <activity android:name=".ui.ProfileActivity" />
+        <activity android:name=".InfoActivity" />
+
+        <activity
+            android:name=".ui.PuntuarProfesionalActivity"
+            android:exported="false"
+            android:label="Puntuar profesional" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Aprop" />
+    </application>
+
+</manifest>

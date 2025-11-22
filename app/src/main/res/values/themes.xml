@@ -1,0 +1,29 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+<!-- Tema principal compatible con Material Components -->
+<style name="Theme.Aprop" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <!-- Colores principales -->
+    <item name="colorPrimary">@color/primary_blue</item>
+    <item name="colorPrimaryVariant">@color/secondary_blue</item>
+    <item name="colorOnPrimary">@color/white</item>
+
+    <item name="colorSecondary">@color/accent_green</item>
+    <item name="colorSecondaryVariant">@color/background_green</item>
+    <item name="colorOnSecondary">@color/text_black</item>
+
+    <!-- Colores de error -->
+    <item name="colorError">@color/button_red</item>
+    <item name="colorOnError">@color/white</item>
+
+    <!-- Fondo -->
+    <item name="android:colorBackground">@color/background_gray</item>
+
+    <!-- Estilo por defecto para MaterialButton -->
+    <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+</style>
+
+</resources>
+
+
+

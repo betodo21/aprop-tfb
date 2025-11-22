@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permite HTTP solo a tu dominio -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">aprop.1-s.es</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/background_gray">
+
+    <TextView
+        android:id="@+id/textViewUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido Usuario 👤"
+        android:textSize="24sp"
+        android:textColor="@color/text_black"
+        android:paddingBottom="32dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonVerRubros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VER PROFESIONALES POR RUBRO"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_blue"
+        app:cornerRadius="24dp"
+        android:elevation="4dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="16dp" />
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonMisReservas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MIS RESERVAS"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_blue"
+        app:cornerRadius="24dp"
+        android:elevation="4dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="16dp" />
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonPerfilUsuario"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VER / EDITAR PERFIL"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_green"
+        app:cornerRadius="24dp"
+        android:elevation="4dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+</LinearLayout>
